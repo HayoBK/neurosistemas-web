@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09",
+  "actualizado": "2026-12-11",
   "fuentes": [
     {
       "nombre": "Pedro E. Maldonado",
@@ -44,7 +44,7 @@
     {
       "nombre": "Joaquín Valdés Bize",
       "orcid": "0000-0003-3222-8440",
-      "trabajos": 11
+      "trabajos": 12
     },
     {
       "nombre": "Cristian Fernández",
@@ -73,6 +73,19 @@
     }
   ],
   "publicaciones": [
+    {
+      "anio": 2026,
+      "titulo": "Automated speech and language markers for under-resourced settings: Capturing mild cognitive impairment in a Peruvian cohort",
+      "autores": "Pérez, G., Caro, I., Alcocer-Castro, M., Rivera-Fernández, C., Welford, A. S., Ferrante, F. J., Inchauspe, J., <b>Valdés, J.</b>, Pelle, P., Ferrer, L., García, A. M. &amp; Soto-Añari, M.",
+      "revista": "Cortex",
+      "doi": "10.1016/j.cortex.2026.12.001",
+      "url": "",
+      "tipo": "journal-article",
+      "miembros": [
+        "Joaquín Valdés Bize"
+      ],
+      "fuente": "orcid"
+    },
     {
       "anio": 2026,
       "titulo": "Consciousness as subjective experience emerges from the dynamics of the mental-simulation versus environment-coupling axis.",
