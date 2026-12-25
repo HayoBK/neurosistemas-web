@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24",
+  "actualizado": "2026-12-25",
   "fuentes": [
     {
       "nombre": "Pedro E. Maldonado",
@@ -74,15 +74,28 @@
   ],
   "publicaciones": [
     {
-      "anio": 2026,
+      "anio": 2027,
       "titulo": "Automated speech and language markers for under-resourced settings: Capturing mild cognitive impairment in a Peruvian cohort",
       "autores": "Pérez, G., Caro, I., Alcocer-Castro, M., Rivera-Fernández, C., Welford, A. S., Ferrante, F. J., Inchauspe, J., <b>Valdés, J.</b>, Pelle, P., Ferrer, L., García, A. M. &amp; Soto-Añari, M.",
-      "revista": "Cortex",
+      "revista": "Cortex, 207, 38-52",
       "doi": "10.1016/j.cortex.2026.12.001",
       "url": "",
       "tipo": "journal-article",
       "miembros": [
         "Joaquín Valdés Bize"
+      ],
+      "fuente": "orcid"
+    },
+    {
+      "anio": 2027,
+      "titulo": "Inferring Preoperative Cognitive Function From Intraoperative Electroencephalography in Elderly Patients Using Machine Learning",
+      "autores": "Pedemonte, J. C., Sun, H., Freedman, I. G., Turco, I., Wiredu, K., Penna, A., <b>Egaña, J. I.</b>, Gutierrez, R., Ibacache, M., Cortínez, L. I., Westover, M. B., Akeju, O. &amp; Boncompte, G.",
+      "revista": "IEEE Transactions on Biomedical Engineering, 74, 51-59",
+      "doi": "10.1109/tbme.2026.3671187",
+      "url": "",
+      "tipo": "journal-article",
+      "miembros": [
+        "José Ignacio Egaña"
       ],
       "fuente": "orcid"
     },
@@ -109,19 +122,6 @@
       "tipo": "journal-article",
       "miembros": [
         "Pedro E. Maldonado"
-      ],
-      "fuente": "orcid"
-    },
-    {
-      "anio": 2026,
-      "titulo": "Inferring preoperative cognitive function from intraoperative electroencephalography in elderly patients using machine learning",
-      "autores": "Pedemonte, J. C., Sun, H., Freedman, I. G., Turco, I., Wiredu, K., Penna, A., <b>Egaña, J. I.</b>, Gutierrez, R., Ibacache, M., Cortínez, L. I., Westover, M. B., Akeju, O. &amp; Boncompte, G.",
-      "revista": "IEEE Transactions on Biomedical Engineering, 1-10",
-      "doi": "10.1109/tbme.2026.3671187",
-      "url": "",
-      "tipo": "journal-article",
-      "miembros": [
-        "José Ignacio Egaña"
       ],
       "fuente": "orcid"
     },
